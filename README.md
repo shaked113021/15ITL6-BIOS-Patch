@@ -3,7 +3,7 @@
 *Use at your own risk*
 
 ## Prerequisites
-- have "GGCN61WW" update installed
+- have "GGCN61WW" update installed(Cloned here for convenience)
 - have an available USB stick to run EfiShell
 - Disable "Secure Boot"(to boot into EfiShell usb, if you have problems booting to windows 11 during installation, you may want to consider a second usb with [Hiren's BootCD PE](https://www.hirensbootcd.org/))
 
