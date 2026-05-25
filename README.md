@@ -15,7 +15,7 @@
 1. format a flashdrive to fat32 then extract efi_env.zip and copy all the files to the usb(The root of the usb should contain the EFI folder)
 1. boot to the usb(you can get to the Boot menu by powering on the laptop with the Novo Button)
 1. Navigate to the flashdrive(Should be fs0 or fs1) by writing its alias followed by a Colon(i.e. fs0:) then press ENTER
-1. Run update_iME.nsh(by typing "update_iME.nsh" and pressing ENTER
+1. Run update_iME.nsh(by typing "update_iME.nsh" and pressing ENTER)
 1. Run disable_flash_protection.nsh
 1. reset to get into windows
 
