@@ -1,4 +1,4 @@
-# Lenovo IdeaPad 3 15ITL6 BIOS Patch(Unofficial GGCN62WW Update)
+# Lenovo IdeaPad 3 15ITL6 BIOS Patch(Unofficial GGCN62WW + GGCN63WW Update)
 
 *Use at your own risk*
 
@@ -8,6 +8,9 @@
 - Disable "Secure Boot"(to boot into EfiShell usb, if you have problems booting to windows 11 during installation, you may want to consider a second usb with [Hiren's BootCD PE](https://www.hirensbootcd.org/))
 
 ## Changelog
+### GGCN63WW
+- Unlocked All Bios Setup Utility menus
+### GGCN62WW
 - Updated Intel ME to CSME 15.0.55.2751(vuln INTEL-SA-00539, INTEL-SA-00699, INTEL-SA-00610, INTEL-SA-00613, INTEL-SA-00783, INTEL-SA-00923, INTEL-SA-00999, INTEL-SA-01152, INTEL-SA-01280, INTEL-SA-01315, INTEL-SA-01342)
 - Updated Microcode to Latest from <https://github.com/intel/Intel-Linux-Processor-Microcode-Data-Files/releases/tag/microcode-20260210> (More info [here](https://cdrdv2.intel.com/v1/dl/getContent/631123))
 
